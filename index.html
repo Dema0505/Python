@@ -1,0 +1,1039 @@
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><!--<base href="https://hb.ru-msk.vkcloud-storage.ru/landings-prod-private/27c956ff-61e5-466d-8027-6ada3694043d/index.html?response-cache-control=no-store&amp;response-content-type=text%2Fhtml%3Bcharset%3DUTF-8&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Date=20261129T174230Z&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Credential=gdX6KEFsdie45FSwPttkw5%2F20261129%2Fru-msk%2Fs3%2Faws4_request&amp;X-Amz-Expires=3600&amp;X-Amz-Signature=0a6d3d91209730f8da514ef144c1ae99477e7aed0161e219e2f45f5eb7d834b1">--><base href=".">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Курс «Python-разработчик с нуля» — Skillfactory</title>
+  <meta name="description" content="Онлайн-курс Skillfactory для тех, кто хочет освоить Python с нуля и начать путь в IT без опыта программирования.">
+  <meta property="og:title" content="Курс «Python-разработчик с нуля» — Skillfactory">
+  <meta property="og:description" content="Освойте Python с нуля на онлайн-курсе Skillfactory с индивидуальным подходом и понятной программой для новичков.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/image-4.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Курс «Python-разработчик с нуля» — Skillfactory">
+  <meta name="twitter:description" content="Онлайн-курс Python для новичков без опыта в IT. Индивидуальный подход и удобный формат обучения.">
+  <link rel="icon" href="https://hb.ru-msk.vkcloud-storage.ru/landings-prod-public/9ab11b9f-d2b8-4c36-9fee-54d6d912c875/image-3.jpg">
+  <style>
+    :root {
+      --navy: #14213d;
+      --navy-deep: #0d182f;
+      --light: #f8fafc;
+      --paper: #ffffff;
+      --ink: #172033;
+      --muted: #667085;
+      --line: #dce3ed;
+      --orange: #fca311;
+      --orange-dark: #d98400;
+      --soft-orange: #fff1d6;
+      --max: 1180px;
+      --radius: 18px;
+      --shadow: 0 18px 48px rgba(20, 33, 61, .1);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--light);
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    :focus-visible {
+      outline: 3px solid var(--orange);
+      outline-offset: 4px;
+    }
+
+    .container {
+      width: min(var(--max), calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    .site-header {
+      position: absolute;
+      inset: 0 0 auto;
+      z-index: 10;
+      color: #fff;
+    }
+    .nav {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: -.02em;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      color: var(--navy);
+      background: var(--orange);
+      border-radius: 9px;
+      font-size: 18px;
+      font-weight: 900;
+    }
+    .brand-text small {
+      display: block;
+      color: rgba(255,255,255,.62);
+      font-size: 10px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .brand-text span {
+      display: block;
+      font-size: 15px;
+      line-height: 1.15;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 14px;
+      color: rgba(255,255,255,.78);
+    }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: #fff; }
+    .nav-action {
+      color: var(--navy) !important;
+      background: var(--orange);
+      padding: 10px 17px;
+      border-radius: 8px;
+      font-weight: 750;
+    }
+    .menu-toggle {
+      display: none;
+      border: 0;
+      color: #fff;
+      background: transparent;
+      padding: 8px;
+      cursor: pointer;
+    }
+    .menu-toggle svg { width: 26px; height: 26px; }
+
+    .hero {
+      min-height: 710px;
+      display: flex;
+      align-items: center;
+      color: #fff;
+      background: var(--navy) url("https://hb.ru-msk.vkcloud-storage.ru/landings-prod-public/27c956ff-61e5-466d-8027-6ada3694043d/image-5.jpg") center / cover no-repeat;
+      position: relative;
+      isolation: isolate;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: rgba(13, 24, 47, .18);
+    }
+    .hero-content {
+      width: min(640px, 100%);
+      padding: 135px 0 92px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 22px;
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 2px;
+      background: var(--orange);
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      max-width: 650px;
+      margin-bottom: 24px;
+      font-size: clamp(42px, 6vw, 76px);
+      line-height: .99;
+      letter-spacing: -.055em;
+      font-weight: 850;
+    }
+    .hero-lead {
+      max-width: 510px;
+      margin-bottom: 34px;
+      color: rgba(255,255,255,.82);
+      font-size: clamp(17px, 2vw, 20px);
+    }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 0 22px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 800;
+      border: 1px solid transparent;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary {
+      color: var(--navy);
+      background: var(--orange);
+    }
+    .button-primary:hover { background: #ffb52e; }
+    .button-light {
+      color: #fff;
+      border-color: rgba(255,255,255,.35);
+      background: rgba(255,255,255,.06);
+    }
+    .button-light:hover { background: rgba(255,255,255,.13); }
+    .hero-note {
+      margin-top: 17px;
+      color: rgba(255,255,255,.58);
+      font-size: 13px;
+    }
+
+    section { padding: 104px 0; }
+    .section-head {
+      max-width: 700px;
+      margin-bottom: 48px;
+    }
+    .section-kicker {
+      margin-bottom: 12px;
+      color: var(--orange-dark);
+      font-size: 12px;
+      font-weight: 850;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin-bottom: 16px;
+      color: var(--navy);
+      font-size: clamp(32px, 4vw, 52px);
+      line-height: 1.04;
+      letter-spacing: -.045em;
+    }
+    .section-intro {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 18px;
+      max-width: 650px;
+    }
+
+    .problem {
+      background: var(--light);
+    }
+    .problem-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+    .problem-copy h2 { max-width: 520px; }
+    .problem-copy p { color: var(--muted); font-size: 18px; }
+    .problem-list {
+      display: grid;
+      gap: 0;
+      border-top: 1px solid var(--line);
+    }
+    .problem-item {
+      display: grid;
+      grid-template-columns: 42px 1fr;
+      gap: 15px;
+      padding: 21px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .problem-icon {
+      width: 30px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      color: var(--orange-dark);
+      background: var(--soft-orange);
+      border-radius: 50%;
+      font-weight: 900;
+    }
+    .problem-item strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--navy);
+      font-size: 17px;
+    }
+    .problem-item span { color: var(--muted); font-size: 15px; }
+
+    .path {
+      background: var(--navy);
+      color: #fff;
+    }
+    .path h2 { color: #fff; }
+    .path .section-intro { color: rgba(255,255,255,.68); }
+    .path-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid rgba(255,255,255,.2);
+      border-bottom: 1px solid rgba(255,255,255,.2);
+    }
+    .path-step {
+      min-height: 220px;
+      padding: 28px 25px 30px 0;
+      margin-right: 25px;
+      border-right: 1px solid rgba(255,255,255,.2);
+    }
+    .path-step:last-child { border-right: 0; margin-right: 0; }
+    .step-number {
+      margin-bottom: 34px;
+      color: var(--orange);
+      font-size: 15px;
+      font-weight: 850;
+    }
+    .path-step h3 {
+      margin-bottom: 9px;
+      color: #fff;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+    .path-step p {
+      margin-bottom: 0;
+      color: rgba(255,255,255,.65);
+      font-size: 15px;
+    }
+
+    .curriculum {
+      background: #fff;
+    }
+    .curriculum-layout {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 80px;
+      align-items: start;
+    }
+    .curriculum-image {
+      width: 100%;
+      aspect-ratio: 1 / 1.08;
+      object-fit: cover;
+      border-radius: var(--radius);
+    }
+    .curriculum-list {
+      border-top: 1px solid var(--line);
+    }
+    .module {
+      display: grid;
+      grid-template-columns: 45px 1fr auto;
+      gap: 17px;
+      align-items: center;
+      padding: 21px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .module-num {
+      color: var(--orange-dark);
+      font-size: 14px;
+      font-weight: 850;
+    }
+    .module strong {
+      display: block;
+      color: var(--navy);
+      font-size: 18px;
+    }
+    .module span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .module-arrow {
+      color: var(--orange-dark);
+      font-size: 22px;
+    }
+
+    .support {
+      background: var(--soft-orange);
+    }
+    .support-layout {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .support h2 { max-width: 560px; }
+    .support-copy p {
+      max-width: 580px;
+      color: #5e4d31;
+      font-size: 18px;
+    }
+    .support-points {
+      display: grid;
+      gap: 13px;
+      margin-top: 28px;
+      padding: 0;
+      list-style: none;
+    }
+    .support-points li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      color: var(--navy);
+      font-weight: 700;
+    }
+    .support-points svg {
+      flex: 0 0 auto;
+      margin-top: 4px;
+      color: var(--orange-dark);
+    }
+    .support-card {
+      padding: 34px;
+      color: #fff;
+      background: var(--navy);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .support-card-label {
+      margin-bottom: 30px;
+      color: var(--orange);
+      font-size: 12px;
+      font-weight: 850;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .support-card blockquote {
+      margin: 0 0 24px;
+      font-size: 25px;
+      line-height: 1.2;
+      letter-spacing: -.025em;
+    }
+    .support-card-footer {
+      padding-top: 18px;
+      border-top: 1px solid rgba(255,255,255,.2);
+      color: rgba(255,255,255,.65);
+      font-size: 14px;
+    }
+
+    .value {
+      background: #fff;
+    }
+    .value-layout {
+      display: grid;
+      grid-template-columns: 1fr .8fr;
+      gap: 80px;
+      align-items: end;
+    }
+    .value-copy p {
+      max-width: 590px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+    .value-list {
+      display: grid;
+      gap: 0;
+      border-top: 1px solid var(--line);
+    }
+    .value-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 25px;
+      padding: 19px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .value-row strong { color: var(--navy); font-size: 18px; }
+    .value-row span { color: var(--muted); font-size: 14px; text-align: right; }
+
+    .faq {
+      background: var(--light);
+    }
+    .faq-layout {
+      display: grid;
+      grid-template-columns: .7fr 1.3fr;
+      gap: 90px;
+      align-items: start;
+    }
+    .faq-layout h2 { max-width: 380px; }
+    .faq-list {
+      border-top: 1px solid var(--line);
+    }
+    details {
+      border-bottom: 1px solid var(--line);
+    }
+    summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 22px 0;
+      color: var(--navy);
+      cursor: pointer;
+      font-size: 18px;
+      font-weight: 750;
+      list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      flex: 0 0 auto;
+      color: var(--orange-dark);
+      font-size: 26px;
+      font-weight: 400;
+    }
+    details[open] summary::after { content: "−"; }
+    details p {
+      max-width: 700px;
+      margin: -6px 42px 22px 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .final-cta {
+      padding: 88px 0;
+      color: #fff;
+      background: var(--navy);
+    }
+    .final-cta-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+    .final-cta h2 {
+      max-width: 700px;
+      margin-bottom: 0;
+      color: #fff;
+    }
+    .final-cta p {
+      max-width: 480px;
+      margin: 15px 0 0;
+      color: rgba(255,255,255,.68);
+    }
+
+    footer {
+      padding: 34px 0;
+      color: rgba(255,255,255,.64);
+      background: var(--navy-deep);
+      font-size: 13px;
+    }
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .footer-brand { color: #fff; font-weight: 800; }
+    .footer-note { text-align: right; }
+
+    @media (max-width: 860px) {
+      .nav-links {
+        position: absolute;
+        inset: 70px 24px auto;
+        display: none;
+        padding: 18px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        color: var(--navy);
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+      }
+      .nav-links.is-open { display: flex; }
+      .nav-links a {
+        padding: 12px;
+        border-bottom: 1px solid var(--line);
+      }
+      .nav-links a:last-child { border-bottom: 0; }
+      .nav-action { text-align: center; }
+      .menu-toggle { display: block; }
+      .hero { min-height: 680px; background-position: 62% center; }
+      .hero::after { background: rgba(13,24,47,.48); }
+      .problem-layout,
+      .curriculum-layout,
+      .support-layout,
+      .value-layout,
+      .faq-layout {
+        grid-template-columns: 1fr;
+        gap: 42px;
+      }
+      .path-grid { grid-template-columns: repeat(2, 1fr); }
+      .path-step:nth-child(2) { border-right: 0; margin-right: 0; }
+      .path-step:nth-child(-n+2) { border-bottom: 1px solid rgba(255,255,255,.2); }
+      .curriculum-image { max-height: 500px; object-position: center 45%; }
+      .final-cta-inner { align-items: flex-start; flex-direction: column; }
+    }
+
+    @media (max-width: 560px) {
+      .container { width: min(100% - 32px, var(--max)); }
+      section { padding: 72px 0; }
+      .nav { min-height: 68px; }
+      .nav-links { inset: 64px 16px auto; }
+      .hero {
+        min-height: 690px;
+        background-position: 65% center;
+      }
+      .hero-content { padding: 112px 0 70px; }
+      h1 { font-size: clamp(41px, 13vw, 61px); }
+      .hero-actions { align-items: stretch; flex-direction: column; }
+      .button { width: 100%; }
+      .path-grid { grid-template-columns: 1fr; }
+      .path-step,
+      .path-step:nth-child(2) {
+        min-height: auto;
+        margin: 0;
+        padding: 23px 0;
+        border-right: 0;
+        border-bottom: 1px solid rgba(255,255,255,.2);
+      }
+      .path-step:last-child { border-bottom: 0; }
+      .step-number { margin-bottom: 18px; }
+      .module { grid-template-columns: 35px 1fr auto; gap: 10px; }
+      .module strong { font-size: 16px; }
+      .value-row { align-items: flex-start; flex-direction: column; gap: 5px; }
+      .value-row span { text-align: left; }
+      .support-card { padding: 26px; }
+      .support-card blockquote { font-size: 22px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+      .footer-note { text-align: left; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Подойдёт ли курс, если я никогда не программировал?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Да. Курс рассчитан на новичков без опыта в IT: обучение начинается с базовых принципов программирования и постепенно переходит к практике на Python."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Нужно ли профильное образование?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Нет. Для старта не требуется профильное образование. Важнее готовность регулярно заниматься и разбираться в новых темах."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Как проходит обучение?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Обучение проходит онлайн: вы изучаете материалы, выполняете практические задания и двигаетесь по программе в удобном темпе."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Что даёт индивидуальный подход?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Индивидуальный подход помогает учитывать ваш темп, задавать вопросы по сложным темам и получать поддержку в процессе обучения."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Как узнать актуальную стоимость курса?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Нажмите кнопку «Узнать условия обучения», чтобы перейти к актуальной информации о курсе и вариантах покупки."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header" data-ai-path="0">
+    <div class="container nav" data-ai-path="0/0">
+      <a class="brand" href="https://hb.ru-msk.vkcloud-storage.ru/landings-prod-private/27c956ff-61e5-466d-8027-6ada3694043d/index.html?response-cache-control=no-store&amp;response-content-type=text%2Fhtml%3Bcharset%3DUTF-8&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Date=20261129T174230Z&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Credential=gdX6KEFsdie45FSwPttkw5%2F20261129%2Fru-msk%2Fs3%2Faws4_request&amp;X-Amz-Expires=3600&amp;X-Amz-Signature=0a6d3d91209730f8da514ef144c1ae99477e7aed0161e219e2f45f5eb7d834b1#top" aria-label="Skillfactory — курс Python-разработчик с нуля" data-ai-path="0/0/0">
+        <span class="brand-mark" aria-hidden="true" data-ai-path="0/0/0/0">Py</span>
+        <span class="brand-text" data-ai-path="0/0/0/1">
+          <small data-ai-path="0/0/0/1/0">Skillfactory</small>
+          <span data-ai-path="0/0/0/1/1">Python с нуля</span>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-menu" data-ai-path="0/0/1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-ai-path="0/0/1/0">
+          <path d="M4 6h16M4 12h16M4 18h16" data-ai-path="0/0/1/0/0"></path>
+        </svg>
+      </button>
+      <nav class="nav-links" id="main-menu" aria-label="Основная навигация" data-ai-path="0/0/2">
+        <a href="https://hb.ru-msk.vkcloud-storage.ru/landings-prod-private/27c956ff-61e5-466d-8027-6ada3694043d/index.html?response-cache-control=no-store&amp;response-content-type=text%2Fhtml%3Bcharset%3DUTF-8&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Date=20261129T174230Z&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Credential=gdX6KEFsdie45FSwPttkw5%2F20261129%2Fru-msk%2Fs3%2Faws4_request&amp;X-Amz-Expires=3600&amp;X-Amz-Signature=0a6d3d91209730f8da514ef144c1ae99477e7aed0161e219e2f45f5eb7d834b1#program" data-ai-path="0/0/2/0">Программа</a>
+        <a href="https://hb.ru-msk.vkcloud-storage.ru/landings-prod-private/27c956ff-61e5-466d-8027-6ada3694043d/index.html?response-cache-control=no-store&amp;response-content-type=text%2Fhtml%3Bcharset%3DUTF-8&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Date=20261129T174230Z&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Credential=gdX6KEFsdie45FSwPttkw5%2F20261129%2Fru-msk%2Fs3%2Faws4_request&amp;X-Amz-Expires=3600&amp;X-Amz-Signature=0a6d3d91209730f8da514ef144c1ae99477e7aed0161e219e2f45f5eb7d834b1#support" data-ai-path="0/0/2/1">Поддержка</a>
+        <a href="https://hb.ru-msk.vkcloud-storage.ru/landings-prod-private/27c956ff-61e5-466d-8027-6ada3694043d/index.html?response-cache-control=no-store&amp;response-content-type=text%2Fhtml%3Bcharset%3DUTF-8&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Date=20261129T174230Z&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Credential=gdX6KEFsdie45FSwPttkw5%2F20261129%2Fru-msk%2Fs3%2Faws4_request&amp;X-Amz-Expires=3600&amp;X-Amz-Signature=0a6d3d91209730f8da514ef144c1ae99477e7aed0161e219e2f45f5eb7d834b1#faq" data-ai-path="0/0/2/2">Вопросы</a>
+        <a class="nav-action" data-cta="" href="https://hb.ru-msk.vkcloud-storage.ru/landings-prod-private/27c956ff-61e5-466d-8027-6ada3694043d/index.html?response-cache-control=no-store&amp;response-content-type=text%2Fhtml%3Bcharset%3DUTF-8&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Date=20261129T174230Z&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Credential=gdX6KEFsdie45FSwPttkw5%2F20261129%2Fru-msk%2Fs3%2Faws4_request&amp;X-Amz-Expires=3600&amp;X-Amz-Signature=0a6d3d91209730f8da514ef144c1ae99477e7aed0161e219e2f45f5eb7d834b1#purchase" data-ai-path="0/0/2/3">Узнать условия</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" data-ai-path="1">
+    <section class="hero" data-ai-path="1/0">
+      <div class="container" data-ai-path="1/0/0">
+        <div class="hero-content" data-ai-path="1/0/0/0">
+          <div class="eyebrow" data-ai-path="1/0/0/0/0">Онлайн-курс Skillfactory</div>
+          <h1 data-ai-path="1/0/0/0/1">Python-разработчик с нуля</h1>
+          <p class="hero-lead" data-ai-path="1/0/0/0/2">Освойте востребованный язык программирования без опыта в IT — с понятной программой и индивидуальным подходом.</p>
+          <div class="hero-actions" data-ai-path="1/0/0/0/3">
+            <a class="button button-primary" data-cta="" href="https://hb.ru-msk.vkcloud-storage.ru/landings-prod-private/27c956ff-61e5-466d-8027-6ada3694043d/index.html?response-cache-control=no-store&amp;response-content-type=text%2Fhtml%3Bcharset%3DUTF-8&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Date=20261129T174230Z&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Credential=gdX6KEFsdie45FSwPttkw5%2F20261129%2Fru-msk%2Fs3%2Faws4_request&amp;X-Amz-Expires=3600&amp;X-Amz-Signature=0a6d3d91209730f8da514ef144c1ae99477e7aed0161e219e2f45f5eb7d834b1#purchase" data-ai-path="1/0/0/0/3/0">Узнать условия обучения</a>
+            <a class="button button-light" href="https://hb.ru-msk.vkcloud-storage.ru/landings-prod-private/27c956ff-61e5-466d-8027-6ada3694043d/index.html?response-cache-control=no-store&amp;response-content-type=text%2Fhtml%3Bcharset%3DUTF-8&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Date=20261129T174230Z&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Credential=gdX6KEFsdie45FSwPttkw5%2F20261129%2Fru-msk%2Fs3%2Faws4_request&amp;X-Amz-Expires=3600&amp;X-Amz-Signature=0a6d3d91209730f8da514ef144c1ae99477e7aed0161e219e2f45f5eb7d834b1#program" data-ai-path="1/0/0/0/3/1">Посмотреть программу</a>
+          </div>
+          <p class="hero-note" data-ai-path="1/0/0/0/4">Для новичков. Обучение онлайн из любой точки России.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="problem" id="about" data-ai-path="1/1">
+      <div class="container problem-layout" data-ai-path="1/1/0">
+        <div class="problem-copy" data-ai-path="1/1/0/0">
+          <div class="section-kicker" data-ai-path="1/1/0/0/0">С чего начать</div>
+          <h2 data-ai-path="1/1/0/0/1">Не знаете, как войти в IT без технического прошлого?</h2>
+          <p data-ai-path="1/1/0/0/2">Самостоятельное обучение часто превращается в разрозненные уроки и вопросы без ответа. Курс собирает путь в одну последовательную систему.</p>
+        </div>
+        <div class="problem-list" aria-label="Проблемы начинающих" data-ai-path="1/1/0/1">
+          <div class="problem-item" data-ai-path="1/1/0/1/0">
+            <span class="problem-icon" aria-hidden="true" data-ai-path="1/1/0/1/0/0">?</span>
+            <div data-ai-path="1/1/0/1/0/1">
+              <strong data-ai-path="1/1/0/1/0/1/0">Слишком много информации</strong>
+              <span data-ai-path="1/1/0/1/0/1/1">Вы понимаете, что изучать Python полезно, но не знаете, с какой темы начать.</span>
+            </div>
+          </div>
+          <div class="problem-item" data-ai-path="1/1/0/1/1">
+            <span class="problem-icon" aria-hidden="true" data-ai-path="1/1/0/1/1/0">↗</span>
+            <div data-ai-path="1/1/0/1/1/1">
+              <strong data-ai-path="1/1/0/1/1/1/0">Сложно удерживать темп</strong>
+              <span data-ai-path="1/1/0/1/1/1/1">Без понятного маршрута легко отложить обучение после первых трудностей.</span>
+            </div>
+          </div>
+          <div class="problem-item" data-ai-path="1/1/0/1/2">
+            <span class="problem-icon" aria-hidden="true" data-ai-path="1/1/0/1/2/0">✓</span>
+            <div data-ai-path="1/1/0/1/2/1">
+              <strong data-ai-path="1/1/0/1/2/1/0">Нужна обратная связь</strong>
+              <span data-ai-path="1/1/0/1/2/1/1">Индивидуальный подход помогает разбирать вопросы и двигаться дальше увереннее.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="path" id="format" data-ai-path="1/2">
+      <div class="container" data-ai-path="1/2/0">
+        <div class="section-head" data-ai-path="1/2/0/0">
+          <div class="section-kicker" data-ai-path="1/2/0/0/0">Маршрут обучения</div>
+          <h2 data-ai-path="1/2/0/0/1">От первой строки кода — к системному пониманию Python</h2>
+          <p class="section-intro" data-ai-path="1/2/0/0/2">Последовательный формат помогает не перескакивать через базу и постепенно наращивать навыки.</p>
+        </div>
+        <div class="path-grid" data-ai-path="1/2/0/1">
+          <article class="path-step" data-ai-path="1/2/0/1/0">
+            <div class="step-number" data-ai-path="1/2/0/1/0/0">01</div>
+            <h3 data-ai-path="1/2/0/1/0/1">Старт без подготовки</h3>
+            <p data-ai-path="1/2/0/1/0/2">Знакомство с логикой программирования и основами Python.</p>
+          </article>
+          <article class="path-step" data-ai-path="1/2/0/1/1">
+            <div class="step-number" data-ai-path="1/2/0/1/1/0">02</div>
+            <h3 data-ai-path="1/2/0/1/1/1">Практика на задачах</h3>
+            <p data-ai-path="1/2/0/1/1/2">Закрепление материала через упражнения и самостоятельную работу.</p>
+          </article>
+          <article class="path-step" data-ai-path="1/2/0/1/2">
+            <div class="step-number" data-ai-path="1/2/0/1/2/0">03</div>
+            <h3 data-ai-path="1/2/0/1/2/1">Разбор сложного</h3>
+            <p data-ai-path="1/2/0/1/2/2">Вопросы и поддержка помогают разобраться там, где не получается с первого раза.</p>
+          </article>
+          <article class="path-step" data-ai-path="1/2/0/1/3">
+            <div class="step-number" data-ai-path="1/2/0/1/3/0">04</div>
+            <h3 data-ai-path="1/2/0/1/3/1">Уверенное движение</h3>
+            <p data-ai-path="1/2/0/1/3/2">Вы понимаете, что изучаете и какой следующий шаг делать в развитии.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="curriculum" id="program" data-ai-path="1/3">
+      <div class="container curriculum-layout" data-ai-path="1/3/0">
+        <div data-ai-path="1/3/0/0">
+          <div class="section-kicker" data-ai-path="1/3/0/0/0">Что внутри</div>
+          <h2 data-ai-path="1/3/0/0/1">Программа, которая не перегружает на старте</h2>
+          <p class="section-intro" data-ai-path="1/3/0/0/2">Курс выстроен вокруг ключевых навыков, необходимых начинающему Python-разработчику.</p>
+          <img class="curriculum-image" src="https://hb.ru-msk.vkcloud-storage.ru/landings-prod-public/9ab11b9f-d2b8-4c36-9fee-54d6d912c875/image-2.jpg" alt="Начинающий изучает Python за ноутбуком и делает заметки" data-ai-path="1/3/0/0/3">
+        </div>
+        <div class="curriculum-list" aria-label="Основные темы курса" data-ai-path="1/3/0/1">
+          <div class="module" data-ai-path="1/3/0/1/0">
+            <div class="module-num" data-ai-path="1/3/0/1/0/0">01</div>
+            <div data-ai-path="1/3/0/1/0/1"><strong data-ai-path="1/3/0/1/0/1/0">Основы Python</strong><span data-ai-path="1/3/0/1/0/1/1">Переменные, типы данных и базовый синтаксис</span></div>
+            <div class="module-arrow" aria-hidden="true" data-ai-path="1/3/0/1/0/2">→</div>
+          </div>
+          <div class="module" data-ai-path="1/3/0/1/1">
+            <div class="module-num" data-ai-path="1/3/0/1/1/0">02</div>
+            <div data-ai-path="1/3/0/1/1/1"><strong data-ai-path="1/3/0/1/1/1/0">Алгоритмы и логика</strong><span data-ai-path="1/3/0/1/1/1/1">Условия, циклы и способы решать задачи</span></div>
+            <div class="module-arrow" aria-hidden="true" data-ai-path="1/3/0/1/1/2">→</div>
+          </div>
+          <div class="module" data-ai-path="1/3/0/1/2">
+            <div class="module-num" data-ai-path="1/3/0/1/2/0">03</div>
+            <div data-ai-path="1/3/0/1/2/1"><strong data-ai-path="1/3/0/1/2/1/0">Работа с данными</strong><span data-ai-path="1/3/0/1/2/1/1">Структуры данных и обработка информации</span></div>
+            <div class="module-arrow" aria-hidden="true" data-ai-path="1/3/0/1/2/2">→</div>
+          </div>
+          <div class="module" data-ai-path="1/3/0/1/3">
+            <div class="module-num" data-ai-path="1/3/0/1/3/0">04</div>
+            <div data-ai-path="1/3/0/1/3/1"><strong data-ai-path="1/3/0/1/3/1/0">Практические задания</strong><span data-ai-path="1/3/0/1/3/1/1">Закрепление знаний через самостоятельную работу</span></div>
+            <div class="module-arrow" aria-hidden="true" data-ai-path="1/3/0/1/3/2">→</div>
+          </div>
+          <div class="module" data-ai-path="1/3/0/1/4">
+            <div class="module-num" data-ai-path="1/3/0/1/4/0">05</div>
+            <div data-ai-path="1/3/0/1/4/1"><strong data-ai-path="1/3/0/1/4/1/0">Следующий шаг в IT</strong><span data-ai-path="1/3/0/1/4/1/1">Понимание направления для дальнейшего развития</span></div>
+            <div class="module-arrow" aria-hidden="true" data-ai-path="1/3/0/1/4/2">→</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="support" id="support" data-ai-path="1/4">
+      <div class="container support-layout" data-ai-path="1/4/0">
+        <div class="support-copy" data-ai-path="1/4/0/0">
+          <div class="section-kicker" data-ai-path="1/4/0/0/0">Человеческий подход</div>
+          <h2 data-ai-path="1/4/0/0/1">Не оставайтесь один на один с непонятной темой</h2>
+          <p data-ai-path="1/4/0/0/2">Индивидуальный подход делает обучение комфортнее: можно учитывать свой темп, возвращаться к сложным материалам и задавать вопросы по ходу курса.</p>
+          <ul class="support-points" data-ai-path="1/4/0/0/3">
+            <li data-ai-path="1/4/0/0/3/0">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" data-ai-path="1/4/0/0/3/0/0">
+                <path d="m4 10 4 4 8-8" data-ai-path="1/4/0/0/3/0/0/0"></path>
+              </svg>
+              Понятная последовательность тем
+            </li>
+            <li data-ai-path="1/4/0/0/3/1">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" data-ai-path="1/4/0/0/3/1/0">
+                <path d="m4 10 4 4 8-8" data-ai-path="1/4/0/0/3/1/0/0"></path>
+              </svg>
+              Возможность разбирать вопросы
+            </li>
+            <li data-ai-path="1/4/0/0/3/2">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" data-ai-path="1/4/0/0/3/2/0">
+                <path d="m4 10 4 4 8-8" data-ai-path="1/4/0/0/3/2/0/0"></path>
+              </svg>
+              Формат для обучения онлайн
+            </li>
+          </ul>
+        </div>
+        <aside class="support-card" data-ai-path="1/4/0/1">
+          <div class="support-card-label" data-ai-path="1/4/0/1/0">Главное преимущество</div>
+          <blockquote data-ai-path="1/4/0/1/1">Вы получаете не просто набор уроков, а понятный маршрут с поддержкой на каждом этапе.</blockquote>
+          <div class="support-card-footer" data-ai-path="1/4/0/1/2">Курс подходит тем, кто начинает без опыта в IT.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="value" id="value" data-ai-path="1/5">
+      <div class="container value-layout" data-ai-path="1/5/0">
+        <div class="value-copy" data-ai-path="1/5/0/0">
+          <div class="section-kicker" data-ai-path="1/5/0/0/0">Почему Skillfactory</div>
+          <h2 data-ai-path="1/5/0/0/1">Понятное обучение по цене, с которой проще начать</h2>
+          <p data-ai-path="1/5/0/0/2">Курс создан для тех, кто хочет попробовать новое направление без лишних барьеров. Вы изучаете Python в удобном онлайн-формате и получаете индивидуальный подход вместо обучения «для всех одинаково».</p>
+        </div>
+        <div class="value-list" data-ai-path="1/5/0/1">
+          <div class="value-row" data-ai-path="1/5/0/1/0">
+            <strong data-ai-path="1/5/0/1/0/0">Цена</strong>
+            <span data-ai-path="1/5/0/1/0/1">доступный способ начать обучение</span>
+          </div>
+          <div class="value-row" data-ai-path="1/5/0/1/1">
+            <strong data-ai-path="1/5/0/1/1/0">Формат</strong>
+            <span data-ai-path="1/5/0/1/1/1">онлайн из любой точки России</span>
+          </div>
+          <div class="value-row" data-ai-path="1/5/0/1/2">
+            <strong data-ai-path="1/5/0/1/2/0">Подход</strong>
+            <span data-ai-path="1/5/0/1/2/1">внимание к вашему темпу и вопросам</span>
+          </div>
+          <div class="value-row" data-ai-path="1/5/0/1/3">
+            <strong data-ai-path="1/5/0/1/3/0">Уровень</strong>
+            <span data-ai-path="1/5/0/1/3/1">можно начинать без опыта в IT</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" data-ai-path="1/6">
+      <div class="container faq-layout" data-ai-path="1/6/0">
+        <div data-ai-path="1/6/0/0">
+          <div class="section-kicker" data-ai-path="1/6/0/0/0">Вопросы и ответы</div>
+          <h2 data-ai-path="1/6/0/0/1">Перед стартом хочется разобраться в деталях</h2>
+          <p class="section-intro" data-ai-path="1/6/0/0/2">Собрали ответы на вопросы, которые чаще всего возникают у начинающих.</p>
+        </div>
+        <div class="faq-list" data-ai-path="1/6/0/1">
+          <details data-ai-path="1/6/0/1/0">
+            <summary data-ai-path="1/6/0/1/0/0">Подойдёт ли курс, если я никогда не программировал?</summary>
+            <p data-ai-path="1/6/0/1/0/1">Да. Курс рассчитан на новичков без опыта в IT: обучение начинается с базовых принципов программирования и постепенно переходит к практике на Python.</p>
+          </details>
+          <details data-ai-path="1/6/0/1/1">
+            <summary data-ai-path="1/6/0/1/1/0">Нужно ли профильное образование?</summary>
+            <p data-ai-path="1/6/0/1/1/1">Нет. Для старта не требуется профильное образование. Важнее готовность регулярно заниматься и разбираться в новых темах.</p>
+          </details>
+          <details data-ai-path="1/6/0/1/2">
+            <summary data-ai-path="1/6/0/1/2/0">Как проходит обучение?</summary>
+            <p data-ai-path="1/6/0/1/2/1">Обучение проходит онлайн: вы изучаете материалы, выполняете практические задания и двигаетесь по программе в удобном темпе.</p>
+          </details>
+          <details data-ai-path="1/6/0/1/3">
+            <summary data-ai-path="1/6/0/1/3/0">Что даёт индивидуальный подход?</summary>
+            <p data-ai-path="1/6/0/1/3/1">Индивидуальный подход помогает учитывать ваш темп, задавать вопросы по сложным темам и получать поддержку в процессе обучения.</p>
+          </details>
+          <details data-ai-path="1/6/0/1/4">
+            <summary data-ai-path="1/6/0/1/4/0">Как узнать актуальную стоимость курса?</summary>
+            <p data-ai-path="1/6/0/1/4/1">Нажмите кнопку «Узнать условия обучения», чтобы перейти к актуальной информации о курсе и вариантах покупки.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" id="purchase" data-ai-path="1/7">
+      <div class="container final-cta-inner" data-ai-path="1/7/0">
+        <div data-ai-path="1/7/0/0">
+          <div class="section-kicker" data-ai-path="1/7/0/0/0">Следующий шаг</div>
+          <h2 data-ai-path="1/7/0/0/1">Начните путь в Python с понятной первой ступени</h2>
+          <p data-ai-path="1/7/0/0/2">Посмотрите актуальные условия обучения на курсе Skillfactory и выберите подходящий вариант старта.</p>
+        </div>
+        <a class="button button-primary" data-cta="" href="https://hb.ru-msk.vkcloud-storage.ru/landings-prod-private/27c956ff-61e5-466d-8027-6ada3694043d/index.html?response-cache-control=no-store&amp;response-content-type=text%2Fhtml%3Bcharset%3DUTF-8&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Date=20261129T174230Z&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Credential=gdX6KEFsdie45FSwPttkw5%2F20261129%2Fru-msk%2Fs3%2Faws4_request&amp;X-Amz-Expires=3600&amp;X-Amz-Signature=0a6d3d91209730f8da514ef144c1ae99477e7aed0161e219e2f45f5eb7d834b1#top" data-ai-path="1/7/0/1">Узнать условия обучения</a>
+      </div>
+    </section>
+  </main>
+
+  <footer data-ai-path="2">
+    <div class="container footer-inner" data-ai-path="2/0">
+      <div class="footer-brand" data-ai-path="2/0/0">Skillfactory · Python-разработчик с нуля</div>
+      <div class="footer-note" data-ai-path="2/0/1">Онлайн-курс для новичков без опыта в IT</div>
+    </div>
+  </footer>
+
+  <script data-ai-path="3">
+    const menuButton = document.querySelector('.menu-toggle');
+    const menu = document.querySelector('#main-menu');
+
+    menuButton.addEventListener('click', () => {
+      const isOpen = menu.classList.toggle('is-open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
+    });
+
+    menu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        menu.classList.remove('is-open');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'Открыть меню');
+      });
+    });
+  </script>
+
+<script data-ai-bridge="">(function YD(e,t){let n=document.createElement(`div`);n.dataset.aiSelection=`controls`;let r=n.attachShadow({mode:`open`}),i=document.createElement(`style`);i.textContent=`
+    :host {
+      all: initial;
+      position: absolute;
+      inset: 0;
+      z-index: 2147483647;
+      pointer-events: none;
+    }
+
+    :host([hidden]) {
+      display: none;
+    }
+
+    .candidate {
+      position: absolute;
+      box-sizing: border-box;
+      border: 1px solid #2563eb;
+      border-radius: 3px;
+      background: #2563eb24;
+      pointer-events: none;
+    }
+
+    .rectangle {
+      position: absolute;
+      box-sizing: border-box;
+      border: 2px solid #2563eb;
+      background: #2563eb14;
+      pointer-events: auto;
+      cursor: move;
+      touch-action: none;
+    }
+
+    .rectangle:focus-visible, button:focus-visible {
+      outline: 3px solid #1e3a8a;
+      outline-offset: 4px;
+    }
+
+    button {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      padding: 0;
+      border: 2px solid #2563eb;
+      border-radius: 4px;
+      background: white;
+      touch-action: none;
+    }
+
+    [data-handle="nw"] {
+      left: -10px;
+      top: -10px;
+      cursor: nwse-resize;
+    }
+
+    [data-handle="n"] {
+      left: calc(50% - 9px);
+      top: -10px;
+      cursor: ns-resize;
+    }
+
+    [data-handle="ne"] {
+      right: -10px;
+      top: -10px;
+      cursor: nesw-resize;
+    }
+
+    [data-handle="e"] {
+      right: -10px;
+      top: calc(50% - 9px);
+      cursor: ew-resize;
+    }
+
+    [data-handle="se"] {
+      right: -10px;
+      bottom: -10px;
+      cursor: nwse-resize;
+    }
+
+    [data-handle="s"] {
+      left: calc(50% - 9px);
+      bottom: -10px;
+      cursor: ns-resize;
+    }
+
+    [data-handle="sw"] {
+      left: -10px;
+      bottom: -10px;
+      cursor: nesw-resize;
+    }
+
+    [data-handle="w"] {
+      left: -10px;
+      top: calc(50% - 9px);
+      cursor: ew-resize;
+    }
+  `;let a=document.createElement(`div`);a.className=`rectangle`,a.dataset.testid=`ai-selection-rectangle`,a.tabIndex=0,a.setAttribute(`role`,`group`),a.setAttribute(`aria-label`,`Область редактирования. Стрелки перемещают рамку`);for(let[e,t]of Object.entries({nw:`верхний левый`,n:`верхний`,ne:`верхний правый`,e:`правый`,se:`нижний правый`,s:`нижний`,sw:`нижний левый`,w:`левый`})){let n=document.createElement(`button`);n.type=`button`,n.dataset.handle=e,n.setAttribute(`aria-label`,`Изменить размер: ${t} край. Используйте стрелки`),a.append(n)}let o=document.createElement(`div`);r.append(i,o,a),document.documentElement.append(n);let s=!1,c=!1,l=!1,u={x:40,y:40,width:480,height:300},d,f=new Set([`SCRIPT`,`STYLE`,`LINK`,`META`,`BASE`,`TITLE`,`TEMPLATE`,`NOSCRIPT`]),p=Array.from(document.body.querySelectorAll(`[data-ai-path]`)).filter(e=>!f.has(e.tagName));function m(){let e=p.filter(e=>{let t=e.getBoundingClientRect(),n=getComputedStyle(e);return t.width>0&&t.height>0&&n.visibility===`visible`&&n.display!==`none`&&t.left+scrollX>=u.x&&t.top+scrollY>=u.y&&t.right+scrollX<=u.x+u.width&&t.bottom+scrollY<=u.y+u.height});return e.filter(t=>!e.some(e=>e!==t&&e.contains(t)))}function h(e){o.replaceChildren(...e.map(e=>{let t=e.getBoundingClientRect(),n=document.createElement(`div`);return n.className=`candidate`,n.dataset.candidatePath=e.dataset.aiPath,n.style.left=`${t.left+scrollX}px`,n.style.top=`${t.top+scrollY}px`,n.style.width=`${t.width}px`,n.style.height=`${t.height}px`,n}))}function g(){let t=s&&l?m():[];h(t),s&&l&&parent.postMessage({type:`ai-selection-candidates`,token:e,paths:t.map(e=>e.dataset.aiPath)},`*`)}function _(){!s||l||innerWidth<=80||innerHeight<=80||(l=!0,u={x:scrollX+40,y:scrollY+40,width:Math.max(40,Math.min(480,innerWidth-80)),height:Math.max(40,Math.min(300,innerHeight-80))})}function v(){_(),n.hidden=!s||!l,a.style.left=`${u.x}px`,a.style.top=`${u.y}px`,a.style.width=`${u.width}px`,a.style.height=`${u.height}px`,a.style.pointerEvents=c?`none`:`auto`,a.tabIndex=c?-1:0,r.querySelectorAll(`button`).forEach(e=>{e.disabled=c}),g()}function y(t){let n=t.data;t.source===parent&&typeof n==`object`&&n&&`type`in n&&n.type===`ai-selection-config`&&`token`in n&&n.token===e&&`enabled`in n&&typeof n.enabled==`boolean`&&`busy`in n&&typeof n.busy==`boolean`&&(s=n.enabled,c=n.busy,d=void 0,v())}function b(e,t,n,r){let i=e.x,a=e.y,o=i+e.width,s=a+e.height;return t===`move`?(i=Math.max(0,i+n),a=Math.max(0,a+r),{...e,x:i,y:a}):(t.includes(`w`)&&(i=Math.max(0,Math.min(o-24,i+n))),t.includes(`e`)&&(o=Math.max(i+24,o+n)),t.includes(`n`)&&(a=Math.max(0,Math.min(s-24,a+r))),t.includes(`s`)&&(s=Math.max(a+24,s+r)),{x:i,y:a,width:o-i,height:s-a})}function x(e){if(!s||c||e.button!==0)return;let t=e.target;d={pointer:e.pointerId,x:e.clientX+scrollX,y:e.clientY+scrollY,handle:t.dataset.handle??`move`,box:{...u}},a.setPointerCapture(e.pointerId),e.preventDefault(),t.focus()}function S(e){d&&d.pointer===e.pointerId&&(u=b(d.box,d.handle,e.clientX+scrollX-d.x,e.clientY+scrollY-d.y),v())}function C(){d=void 0}function w(e){if(!s||c)return;let t=e.shiftKey?40:10,n={ArrowLeft:[-t,0],ArrowRight:[t,0],ArrowUp:[0,-t],ArrowDown:[0,t]}[e.key];if(!n)return;e.preventDefault();let r=e.target.dataset.handle??`move`;u=b(u,r,...n),v()}function T(t){t.preventDefault(),parent.postMessage({type:`ai-selection-menu`,token:e},`*`)}function ee(e){let t=e.target.closest(`a[href^='#']`);t&&(e.preventDefault(),document.getElementById(decodeURIComponent(t.getAttribute(`href`).slice(1)))?.scrollIntoView())}return t&&(document.addEventListener(`contextmenu`,T),document.addEventListener(`click`,ee)),a.addEventListener(`pointerdown`,x),a.addEventListener(`pointermove`,S),a.addEventListener(`pointerup`,C),a.addEventListener(`pointercancel`,C),a.addEventListener(`keydown`,w),window.addEventListener(`message`,y),window.addEventListener(`scroll`,g),window.addEventListener(`resize`,v),window.addEventListener(`load`,v),v(),parent.postMessage({type:`ai-selection-ready`,token:e},`*`),()=>{document.removeEventListener(`contextmenu`,T),document.removeEventListener(`click`,ee),window.removeEventListener(`message`,y),window.removeEventListener(`scroll`,g),window.removeEventListener(`resize`,v),window.removeEventListener(`load`,v),n.remove()}})("bfad9055-5f88-4448-ba79-a970bd06d70d", true);</script><div data-ai-selection="controls" hidden=""></div></body><div data-ai-selection="controls" hidden=""></div></html>
